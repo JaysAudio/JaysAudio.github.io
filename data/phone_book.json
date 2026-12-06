@@ -1428,6 +1428,33 @@
 	},
 	{
 
+		"name": "COZOY",
+
+		"phones": [
+			
+			{
+
+				"name": "D2",
+
+				"file": [
+
+					"COZOY D2 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			}
+		
+		]
+
+	},
+	{
+
 		"name": "CRINEAR",
 
 		"phones": [
@@ -1560,7 +1587,23 @@
 		"name": "CVJ",
 
 		"phones": [
+			{
 
+				"name": "CHRYS",
+
+				"file": [
+
+					"CVJ CHRYS Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},	
 			{
 
 				"name": "MYTHERA BLACK RED Stock",
@@ -1602,6 +1645,40 @@
 				"file": [
 
 					"CVJ MYTHERA BGVP CLEAR"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "X CELEST IRIS Stock Rectangle",
+
+				"file": [
+
+					"CVJ X CELEST IRIS Stock Rectangle Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "X CELEST IRIS Stock White",
+
+				"file": [
+
+					"CVJ X CELEST IRIS Stock White Tips"
 
 				],
 
@@ -8301,6 +8378,73 @@
 	},
 	{
 
+		"name": "NSKY",
+
+		"phones": [
+
+			{
+
+				"name": "Gloria",
+
+				"file": [
+
+					"NSKY GLORIA"
+
+				],
+
+				"suffix": [
+
+					"Clear Tips"
+
+				]
+
+			},
+			{
+
+		"name": "NSKY",
+
+		"phones": [
+
+			{
+
+				"name": "Merna",
+
+				"file": [
+
+					"NSKY Merna Clear Tips"
+
+				],
+
+				"suffix": [
+
+					"Clear Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Victoria",
+
+				"file": [
+
+					"NSKY Victoria"
+
+				],
+
+				"suffix": [
+
+					"Clear Tips"
+
+				]
+
+			}
+
+		]
+
+	},
+	{
+
 		"name": "OopusX",
 
 		"phones": [
@@ -13325,7 +13469,24 @@
 
 				"suffix": [
 
-					"Foam"
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Pure White Stock",
+
+				"file": [
+
+					"Truthear Pure White Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
 
 				]
 
