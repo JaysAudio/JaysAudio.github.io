@@ -1546,6 +1546,40 @@
 			},
 			{
 
+				"name": "Monolith Stock Regular",
+
+				"file": [
+
+					"Monolith"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Monolith Stock Wide",
+
+				"file": [
+
+					"Monolith Wide"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Nightfall Stock",
 
 				"file": [
@@ -3249,7 +3283,23 @@
 		"name": "Harmonic Empire",
 
 		"phones": [
+			{
 
+				"name": "Cai Wen Ji",
+
+				"file": [
+
+					"CAIWENJI"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
 			{
 
 				"name": "XIAO QIAO Black Stock",
@@ -5538,6 +5588,23 @@
 				"file": [
 
 					"KLEAN SV SILVER"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Loric",
+
+				"file": [
+
+					"KEFINE LORIC"
 
 				],
 
@@ -12102,7 +12169,40 @@
 				]
 
 			},
+			{
 
+				"name": "Ola 2",
+
+				"file": [
+
+					"OLA 2"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Ola 2 T500 B",
+
+				"file": [
+
+					"OLA 2 T500 B"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
 			{
 
 				"name": "One",
