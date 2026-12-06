@@ -218,17 +218,34 @@
 			},
 			{
 
-				"name": "Salnotes Zero:2",
+				"name": "Sonus",
 
 				"file": [
 
-					"7Hz Salnotes Zero 2 Foam"
+					"7Hz Sonus Foam"
 
 				],
 
 				"suffix": [
 
 					"Foam"
+				
+				]
+
+			},
+			{
+
+				"name": "Sonus 2",
+
+				"file": [
+
+					"7Hz Sonus 2 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
@@ -321,23 +338,6 @@
 			},
 			{
 
-				"name": "Sonus",
-
-				"file": [
-
-					"7Hz Sonus Foam"
-
-				],
-
-				"suffix": [
-
-					"Foam"
-				
-				]
-
-			},
-			{
-
 				"name": "x Crinacle Diablo Stock",
 
 				"file": [
@@ -366,6 +366,40 @@
 				"suffix": [
 
 					"Tips"
+
+				]
+
+			},
+						{
+
+				"name": "x Crinacle Zero 2",
+
+				"file": [
+
+					"7Hz Salnotes Zero 2 Foam"
+
+				],
+
+				"suffix": [
+
+					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "x Crinacle Zero 3",
+
+				"file": [
+
+					"7Hz x Crinacle Zero 3 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
@@ -530,7 +564,23 @@
 				]
 
 			},
+			{
 
+				"name": "Miracle One",
+
+				"file": [
+
+					"AFUL Miracle One Stock White Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock White Tips"
+
+				]
+
+			},
 			{
 
 				"name": "Performer5",
@@ -1429,6 +1479,23 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "Nightfall Stock",
+
+				"file": [
+
+					"Crinear Nightfall Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
 
 				]
 
@@ -2455,6 +2522,33 @@
 		]
 
 	},
+	{
+
+		"name": "EUIU",
+
+		"phones": [
+
+			{
+
+				"name": "UI-09 Stock White Orange",
+
+				"file": [
+
+					"EUIU UI-09 Stock White Orange Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			}	
+
+		]
+
+	},		
 
 	{
 
@@ -5803,6 +5897,23 @@
 			},
 			{
 
+				"name": "KE4 2 Stock",
+
+				"file": [
+
+					"KiwiEars KE4 MK2 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Melody",
 
 				"file": [
@@ -6854,6 +6965,33 @@
 		]
 
 	},
+	{
+
+		"name": "Linsoul",
+
+		"phones": [
+
+			{
+
+				"name": "Avant Stock Clear",
+
+				"file": [
+
+					"Linsoul Avant Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			}
+
+		]
+
+	},
 
 	{
 
@@ -7325,10 +7463,26 @@
 				]
 
 			},
-			
 			{
 
-				"name": "Starfield II",
+				"name": "Position Stock",
+
+				"file": [
+
+					"Moondrop Position Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Starfield 2",
 
 				"file": [
 
@@ -7339,6 +7493,23 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "Starfield 3 Stock",
+
+				"file": [
+
+					"Moondrop Starfield 3 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
 
 				]
 
@@ -7373,6 +7544,23 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "x Crinacle Silicon Stock Clear",
+
+				"file": [
+
+					"Moondrop x Crinacle Silicon Stock Clear Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
 
 				]
 
