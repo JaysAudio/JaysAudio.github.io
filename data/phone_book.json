@@ -235,11 +235,28 @@
 			},
 			{
 
-				"name": "Sonus 2",
+				"name": "Sonus 2 Stock",
 
 				"file": [
 
 					"7Hz Sonus 2 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Sonus 2 Stock Blue",
+
+				"file": [
+
+					"7Hz Sonus 2 Stock Blue Tips"
 
 				],
 
@@ -1627,13 +1644,90 @@
 		]
 
 	},
+	{
+
+		"name": "DITA",
+
+		"phones": [
+
+			{
+
+				"name": "Prelude Stock Clear",
+
+				"file": [
+
+					"DITA Prelude Stock Clear Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			}
+
+		]
+
+	},
 
 	{
 
 		"name": "DUNU",
 
 		"phones": [
-			
+			{
+
+				"name": "Davinci Vitruvian Stock Grey",
+
+				"file": [
+
+					"Dunu Davinci Vitruvian Stock Grey Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Davinci Vitruvian Stock SS",
+
+				"file": [
+
+					"Dunu Davinci Vitruvian SS Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Davinci Vitruvian Stock SS Pro",
+
+				"file": [
+
+					"Dunu Davinci Vitruvian SS Pro Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
  			{
 
 				"name": "DK3001BD Braindance",
@@ -1787,8 +1881,109 @@
 
 				]
 
-			},			
+			},
+			{
 
+				"name": "PRS5 Stock Black",
+
+				"file": [
+
+					"Dunu PRS5 Stock Black Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},			
+			{
+
+				"name": "PRS5 Stock Grey",
+
+				"file": [
+
+					"Dunu PRS5 Stock Grey Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "PRS5 Stock SS",
+
+				"file": [
+
+					"Dunu PRS5 Stock SS Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "PRS6 Stock Black",
+
+				"file": [
+
+					"Dunu PRS6 Stock Black Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "PRS6 Stock Grey",
+
+				"file": [
+
+					"Dunu PRS6 Stock Grey Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "PRS6 Stock SS",
+
+				"file": [
+
+					"Dunu PRS6 Stock SS Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},		
 			{
 
 				"name": "SA6",
@@ -1832,6 +2027,57 @@
 				]
 
 			},
+			{
+
+				"name": "Subsurge Black",
+
+				"file": [
+
+					"Dunu Subsurge Stock Black Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Subsurge Clear",
+
+				"file": [
+
+					"Dunu Subsurge Stock Clear Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Subsurge SS",
+
+				"file": [
+
+					"Dunu Subsurge Stock SS Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},		
 			{
 
 				"name": "Titan S2",
@@ -10790,6 +11036,23 @@
 			},
 			{
 
+				"name": "Li Yuan Sancai Regular",
+
+				"file": [
+
+					"TangZu Li Yuan Sancai Regular"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Noir Blanc Azla Origin",
 
 				"file": [
@@ -11116,6 +11379,91 @@
 			},
 			{
 
+				"name": "XUAN WU GATE 2 PRISM WIDE",
+
+				"file": [
+
+					"TangZu Xuan Wu Gate 2 Prism Wide"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "XUAN WU GATE 2 SANCAI REGULAR",
+
+				"file": [
+
+					"TangZu Xuan Wu Gate 2 Sancai Regular Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "XUAN WU GATE 2 SONIC BLACK",
+
+				"file": [
+
+					"TangZu Xuan Wu Gate 2 Sonic Black Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "XUAN WU GATE 2 SONIC CLEAR",
+
+				"file": [
+
+					"TangZu Xuan Wu Gate 2 Sonic Clear Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "XUAN WU GATE 2 SANCAI WIDE",
+
+				"file": [
+
+					"TangZu Xuan Wu Gate 2 Sancai Wide Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "XUE TAO Sancai Regular",
 
 				"file": [
@@ -11290,6 +11638,40 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "Bunny Gaming 3.5mm Stock",
+
+				"file": [
+
+					"Tanchjim Bunny Gaming 3.5MM Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Bunny Gaming DSP Stock",
+
+				"file": [
+
+					"Tanchjim Bunny Gaming DSP Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
 
 				]
 
@@ -11517,6 +11899,40 @@
 			},
 			{
 
+				"name": "Kasier Bass",
+
+				"file": [
+
+					"Tanchjim Kaiser Bass Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Kasier Treble",
+
+				"file": [
+
+					"Tanchjim Kaiser Treble Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Nora",
 
 				"file": [
@@ -11700,6 +12116,23 @@
 		"name": "ThieAudio",
 
 		"phones": [
+			{
+
+				"name": "Clairvoyance MK2 Stock",
+
+				"file": [
+
+					"Thieaudio Clairvoyance MK2 Stock Silicone Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},	
 
 			{
 
@@ -12153,6 +12586,23 @@
 				"file": [
 
 					"VALHALLA CLEAR"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "V16 Divinity Stock",
+
+				"file": [
+
+					"Thieaudio V16 DIVINITY Stock Slicone Tips"
 
 				],
 
