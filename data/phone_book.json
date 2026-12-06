@@ -4684,6 +4684,22 @@
 			},
 			{
 
+				"name": "Fiesta Stock Black",
+
+				"file": [
+
+					"JUZEAR Fiesta Stock Black Tips"
+
+				],
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "HARRIER DIVINUS WIDE",
 
 				"file": [
@@ -8513,6 +8529,22 @@
 			},
 			{
 
+				"name": "PATADA Stock",
+
+				"file": [
+
+					"PUNCHAUDIO PATADA Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+			},
+			{
+
 				"name": "PORTAZO Stock Black",
 
 				"file": [
@@ -8594,6 +8626,32 @@
 				"suffix": [
 
 					" SF CP155"
+
+				]
+
+			}
+
+		]
+
+	},
+	{
+
+		"name": "QoA",
+
+		"phones": [
+			{
+
+				"name": "Matador Stock Black",
+
+				"file": [
+
+					"QoA Matador Stock Black Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
 
 				]
 
@@ -8772,6 +8830,33 @@
 				"file": [
 
 					"AV CJ20"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			}
+
+		]
+
+	},
+	{
+
+		"name": "RUVIEST",
+
+		"phones": [
+
+			{
+
+				"name": "Viola Stock",
+
+				"file": [
+
+					"RUVIEST Viola Stock Tips"
 
 				],
 
