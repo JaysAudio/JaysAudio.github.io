@@ -1251,6 +1251,23 @@
 			},
 			{
 
+				"name": "PHOENIX",
+
+				"file": [
+
+					"CCA PHOENIX"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "POLARIS 0000",
 
 				"file": [
@@ -7562,7 +7579,7 @@
 
 			{
 
-				"name": "Chu OG",
+				"name": "Chu 1",
 
 				"file": [
 
@@ -7572,7 +7589,7 @@
 
 				"suffix": [
 
-					"Foam"
+					"Stock Tips"
 
 				]
 
@@ -7580,7 +7597,7 @@
 
 			{
 
-				"name": "CHU II",
+				"name": "CHU 2",
 
 				"file": [
 
@@ -7590,15 +7607,14 @@
 
 				"suffix": [
 
-					"Foam"
+					"Stock Tips"
 
 				]
 
 			},
-
 			{
 
-				"name": "CHU II DSP",
+				"name": "CHU 2 DSP",
 
 				"file": [
 
@@ -7608,7 +7624,24 @@
 
 				"suffix": [
 
-					"Foam"
+					"Stock Tips"
+
+				]
+
+			}, 
+			{
+
+				"name": "CHU 3",
+
+				"file": [
+
+					"Moondrop Chu 3 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
@@ -10364,6 +10397,23 @@
 		"phones": [
 			{
 
+				"name": "LYREBIRD",
+
+				"file": [
+
+					"LYREBIRD"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "NIGHTINGALE",
 
 				"file": [
@@ -10443,7 +10493,7 @@
 
 				"suffix": [
 
-					"Foam"
+					"Stock Tips"
 
 				]
 
