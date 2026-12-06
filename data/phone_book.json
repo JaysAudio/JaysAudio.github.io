@@ -5154,6 +5154,54 @@
 			},
 			{
 
+				"name": "Nimbus Black Nozzle",
+
+				"file": [
+
+					"juzear nimbus black"
+
+				],
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Nimbus Red Nozzle",
+
+				"file": [
+
+					"juzear nimbus RED"
+
+				],
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Nimbus White Nozzle",
+
+				"file": [
+
+					"juzear nimbus WHITE"
+
+				],
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "x ZEOS DEFIANT",
 
 				"file": [
@@ -7253,6 +7301,23 @@
 			},
 			{
 
+				"name": "Sonata",
+
+				"file": [
+
+					"Sonata Grey"
+
+				],
+
+				"suffix": [
+
+					"Grey Tips"
+
+				]
+
+			},
+			{
+
 				"name": "S08",
 
 				"file": [
@@ -9105,7 +9170,60 @@
 
 				]
 
+			},
+			{
+
+				"name": "Misty Blue",
+
+				"file": [
+
+					"MISTY BLUE STOCK TIPS"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Misty Blue TRI",
+
+				"file": [
+
+					"MISTY BLUE TRI TIPS R"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Misty Blue Wide",
+
+				"file": [
+
+					"MISTY BLUE WIDE TIPS"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
 			}
+
+
 
 		]
 
