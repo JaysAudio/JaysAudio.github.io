@@ -8234,6 +8234,23 @@
 			},
 			{
 
+				"name": "LAVA",
+
+				"file": [
+
+					"CKLVX LAVA"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "SLIIVO SLA3",
 
 				"file": [
@@ -9156,6 +9173,40 @@
 		"phones": [
 			{
 
+				"name": "Bijou Black",
+
+				"file": [
+
+					"BIJOU BLACK"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Bijou Blue",
+
+				"file": [
+
+					"BIJOU BLUE"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Matador Stock Black",
 
 				"file": [
@@ -9221,9 +9272,41 @@
 
 				]
 
+			},
+			{
+
+				"name": "x 7A RYUSEI Black",
+
+				"file": [
+
+					"RYUSEI BLACK"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "x 7A RYUSEI White",
+
+				"file": [
+
+					"RYUSEI"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
 			}
-
-
 
 		]
 
