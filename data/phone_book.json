@@ -852,7 +852,33 @@
 		]
 
 	},
+	{
 
+		"name": "ARTPICAL",
+
+		"phones": [
+			
+			{
+
+				"name": "RAPHAEL",
+
+				"file": [
+
+					"ARTPICAL RAPHAEL Clear Tips"
+
+				],
+
+				"suffix": [
+
+					"Clear Tips"
+
+				]
+
+			}
+
+		]
+
+	},
 	{
 
 		"name": "ARTTI",
@@ -1175,6 +1201,24 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "WINTER 2",
+
+
+				"file": [
+
+					"BQEYZ WINTER 2 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
@@ -2537,7 +2581,23 @@
 				]
 
 			},
+			{
 
+				"name": "Diva Fixed White Switch",
+
+				"file": [
+
+					"Elysian Diva White Switch FIXED"
+
+				],
+
+				"suffix": [
+
+					"Clear Tips"
+
+				]
+
+			},
 			{
 
 				"name": "Pilgrim",
@@ -2551,6 +2611,23 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "Pilgrim 26",
+
+				"file": [
+
+					"ELYSIAN PILGRIM 26 Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
@@ -2950,10 +3027,87 @@
 	},
 	{
 
+		"name": "Errand",
+
+		"phones": [
+			{
+
+				"name": "Resonance Stock White",
+
+				"file": [
+
+					"Erand Resonance 5 Stock White Tips"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			}
+
+
+		]
+
+	},
+	{
+
 		"name": "EUIU",
 
 		"phones": [
+			{
 
+				"name": "EI-01 Grey Stock",
+
+				"file": [
+
+					"EUIU EI01"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "EI-01 White Orange",
+
+				"file": [
+
+					"EUIU EI01 WHITE ORANGE"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},		
+			{
+
+				"name": "UI-05",
+
+				"file": [
+
+					"EUIU UI05"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},	
 			{
 
 				"name": "UI-09 Stock White Orange",
@@ -4765,6 +4919,40 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "MISTWOOD Bronze Nozzle Clear",
+
+				"file": [
+
+					"MISTWOOD BRONZE CLEAR"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "MISTWOOD Silver Nozzle Clear",
+
+				"file": [
+
+					"MISTWOOD SILVER CLEAR"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
