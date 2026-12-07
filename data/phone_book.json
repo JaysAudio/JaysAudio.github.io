@@ -1423,7 +1423,57 @@
 				]
 
 			},
+			{
 
+				"name": "RHAPSODY ALL OFF",
+
+				"file": [
+
+					"CCA RHAPSODY ALL OFF"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "RHAPSODY ALL ON",
+
+				"file": [
+
+					"CCA RHAPSODY ALL ON"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "RHAPSODY ONONOFFOFF",
+
+				"file": [
+
+					"CCA RHAPSODY ONONOFFOFF"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
 			{
 
 				"name": "TRIO 0000",
@@ -6802,6 +6852,23 @@
 				"suffix": [
 
 					"Foam"
+
+				]
+
+			},
+			{
+
+				"name": "Stardust",
+
+				"file": [
+
+					"Kiwiears Stardust"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
