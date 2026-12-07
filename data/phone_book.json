@@ -953,6 +953,33 @@
 	},
 	{
 
+		"name": "Beyerdynamics",
+
+		"phones": [
+
+			{
+
+				"name": "DT30 IE",
+
+				"file": [
+
+					"BEYER DT30"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			}
+
+		]
+
+	},
+	{
+
 		"name": "Binary",
 
 		"phones": [
@@ -2441,7 +2468,32 @@
 		]
 
 	},
+	{
 
+		"name": "Effect Audio",
+
+		"phones": [
+			{
+
+				"name": "Perseus",
+
+				"file": [
+
+					"Effect Perseus"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			}
+
+		]
+
+	},
 	{
 
 		"name": "Elysian",
@@ -8234,7 +8286,7 @@
 			},
 			{
 
-				"name": "LAVA",
+				"name": "CKLVX LAVA",
 
 				"file": [
 
@@ -8497,6 +8549,40 @@
 
 				]
 
+			},
+			{
+
+				"name": "NX8TI Gold Nozzle",
+
+				"file": [
+
+					"NX8TI GOLD"
+
+				],
+
+				"suffix": [
+
+					"Stock KB07 Tips"
+
+				]
+
+			},
+			{
+
+				"name": "NX8TI Silver Nozzle",
+
+				"file": [
+
+					"NX8TI"
+
+				],
+
+				"suffix": [
+
+					"Stock KB07 Tips"
+
+				]
+
 			}
 
 		]
@@ -8570,7 +8656,7 @@
 
 				"file": [
 
-					"NSKY Merna Clear Tips"
+					"NSKY Merna Softears UltraClear Tips"
 
 				],
 
@@ -10768,6 +10854,23 @@
 			},
 			{
 
+				"name": "QUE UTG",
+
+				"file": [
+
+					"QUE UTG"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "SM100 Stock",
 
 				"file": [
@@ -10827,7 +10930,23 @@
 		"name": "Softears",
 
 		"phones": [
-		
+			{
+
+				"name": "EDGE",
+
+				"file": [
+
+					"Softears Edge"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
 			{
 
 				"name": "RSV",
