@@ -1012,6 +1012,23 @@
 
 			{
 
+				"name": "Aspara",
+
+				"file": [
+
+					"Binary Aspara Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Dynaquattro",
 
 				"file": [
@@ -7857,7 +7874,24 @@
 			},
 			{
 
-				"name": "Astru Stock",
+				"name": "Amurg",
+
+				"file": [
+
+					"Meze Amurg Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Astru",
 
 				"file": [
 
@@ -7867,7 +7901,24 @@
 
 				"suffix": [
 
-					"Tips"
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Astru 2nd Unit",
+
+				"file": [
+
+					"Meze Astru Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
 
 				]
 
