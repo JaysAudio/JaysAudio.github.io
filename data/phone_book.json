@@ -2469,6 +2469,49 @@
 	},
 	{
 
+		"name": "DynaMelody",
+
+		"phones": [
+			{
+
+				"name": "Blossom",
+
+				"file": [
+
+					"DynaMelody Blossom Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Blossom Swirl",
+
+				"file": [
+
+					"DynaMelody Blossom Stock Swirl Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			}
+
+		]
+
+	},
+	{
+
 		"name": "EarAcoustic",
 
 		"phones": [
