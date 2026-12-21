@@ -13124,7 +13124,23 @@
 				]
 
 			},	
+			{
 
+				"name": "Clairvoyance MK2 2nd Unit",
+
+				"file": [
+
+					"Thieaudio Clairvoyance MK2 Second Unit Stock Tips"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},	
 			{
 
 				"name": "Hype 2",
@@ -15410,6 +15426,40 @@
 
 				]
 
+			},
+			{
+			
+
+				"name": "x 0diBi SAMSAM Black",
+
+				"file": [
+
+					"ZIIGAAT SAMSAM BLACK"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+			},
+			{
+			
+
+				"name": "x 0diBi SAMSAM Clear",
+
+				"file": [
+
+					"ZIIGAAT SAMSAM CLEAR"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
 			},
 			{
 			
