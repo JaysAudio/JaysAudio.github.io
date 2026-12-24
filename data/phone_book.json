@@ -6803,6 +6803,57 @@
 			},
 			{
 
+				"name": "Marcato",
+
+				"file": [
+
+					"MARCATO STOCK"
+
+				],
+
+				"suffix": [
+
+					"Stock"
+
+				]
+
+			},
+			{
+
+				"name": "Marcato KB07",
+
+				"file": [
+
+					"MARCATO KB07"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
+				"name": "Marcato ZIIGAAT CLEAR",
+
+				"file": [
+
+					"MARCATO CLEAR"
+
+				],
+
+				"suffix": [
+
+					"Tips"
+
+				]
+
+			},
+			{
+
 				"name": "Melody",
 
 				"file": [
