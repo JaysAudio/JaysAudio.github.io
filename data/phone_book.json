@@ -5032,7 +5032,74 @@
 		"name": "InAwaken",
 
 		"phones": [
+			{
 
+				"name": "BLAZE AURA OFF Blue",
+
+				"file": [
+
+					"InAwaken Blaze Aura Stock Blue Tips OFF"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "BLAZE AURA ON Blue",
+
+				"file": [
+
+					"InAwaken Blaze Aura Stock Blue Tips ON"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "BLAZE AURA OFF Clear",
+
+				"file": [
+
+					"InAwaken Blaze Aura Stock Clear Tips OFF"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
+			{
+
+				"name": "BLAZE AURA OFF Grey",
+
+				"file": [
+
+					"InAwaken Blaze Aura Stock Grey Tips OFF"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips"
+
+				]
+
+			},
 			{
 
 				"name": "DAWN-M",
@@ -6807,13 +6874,13 @@
 
 				"file": [
 
-					"MARCATO STOCK"
+					"MARCATO STOCK WIDE"
 
 				],
 
 				"suffix": [
 
-					"Stock"
+					"Stock Wide"
 
 				]
 
