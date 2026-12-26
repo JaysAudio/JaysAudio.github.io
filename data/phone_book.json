@@ -9211,71 +9211,104 @@
 		"name": "OopusX",
 
 		"phones": [
-
 			{
 
-				"name": "OP.22 HOLLOW SWITCH SMOOTH",
+				"name": "OP.20 HOLLOW SWITCH",
 
 				"file": [
 
-					"OOOPUSX OP.22 HOLLOW SMOOTH"
+					"OP.20 STOCK HOLLOW"
 
 				],
 
 				"suffix": [
 
-					"Tips"
+					"Stock Black Tips Both Sticky and Silicone"
 
 				]
 
 			},
 			{
 
-				"name": "OP.22 HOLLOW SWITCH STICKY",
+				"name": "OP.20 SOLID BASS SWITCH",
 
 				"file": [
 
-					"OOOPUSX OP.22 HOLLOW STICKY"
+					"OP.20 STOCK SOLID BASS"
 
 				],
 
 				"suffix": [
 
-					"Tips"
+					"Stock Black Tips Both Sticky and Silicone"
 
 				]
 
 			},
 			{
 
-				"name": "OP.22 SOLID SWITCH SMOOTH",
+				"name": "OP.22 HOLLOW SWITCH",
 
 				"file": [
 
-					"OOOPUSX OP.22 SOLID SMOOTH"
+					"OP.22 HOLLOW"
 
 				],
 
 				"suffix": [
 
-					"Tips"
+					"Stock Black Tips Both Sticky and Silicone"
 
 				]
 
 			},
 			{
 
-				"name": "OP.22 SOLID SWITCH STICKY",
+				"name": "OP.22 SOLID BASS SWITCH",
 
 				"file": [
 
-					"OOOPUSX OP.22 SOLID STICKY"
+					"OP.22 SOLID BASS"
 
 				],
 
 				"suffix": [
 
-					"Tips"
+					"Stock Black Tips Both Sticky and Silicone"
+
+				]
+
+			},
+			{
+
+				"name": "OP.24 1ST CIRCLE SWITCH",
+
+				"file": [
+
+					"OP.24 STOCK GLOSS 1ST CIRCLE"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips Both Clear and White"
+
+				]
+
+			},
+			{
+
+				"name": "OP.24 2ND CIRCLE SWITCH",
+
+				"file": [
+
+					"OP.24 STOCK GLOSS 2ND CIRCLE"
+
+				],
+
+				"suffix": [
+
+					"Stock Tips Both Clear and White"
 
 				]
 
